@@ -1,0 +1,11 @@
+[package]
+name = "smt-core"
+version = "0.1.0"
+edition = "2021"
+description = "SMT solver core with theory combination and congruence closure"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/smt-core"
+keywords = ["smt", "solver", "congruence", "formal-methods", "verification"]
+categories = ["algorithms", "mathematics", "science"]
+
+[dependencies]
